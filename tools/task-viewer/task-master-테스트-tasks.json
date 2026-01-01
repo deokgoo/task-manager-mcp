@@ -1,0 +1,28 @@
+[
+  {
+    "id": "TASKMASTER테스트-001",
+    "title": "Chrome MCP 연동 테스트",
+    "description": "Chrome DevTools MCP와 Task Master 간 데이터 흐름 확인",
+    "status": "pending",
+    "priority": "High",
+    "assignee": "Unassigned",
+    "labels": [],
+    "created": "2026-01-01T10:16:10.964Z",
+    "updated": "2026-01-01T10:16:10.964Z",
+    "jiraLink": "",
+    "notes": "프로젝트: Task Master 테스트, 수동 생성됨"
+  },
+  {
+    "id": "TASKMASTER테스트-002",
+    "title": "단순화된 UI 검증",
+    "description": "11개 도구로 축소된 기능들이 정상 작동하는지 확인",
+    "status": "pending",
+    "priority": "Medium",
+    "assignee": "Unassigned",
+    "labels": [],
+    "created": "2026-01-01T10:16:10.964Z",
+    "updated": "2026-01-01T10:16:10.964Z",
+    "jiraLink": "",
+    "notes": "프로젝트: Task Master 테스트, 수동 생성됨"
+  }
+]
